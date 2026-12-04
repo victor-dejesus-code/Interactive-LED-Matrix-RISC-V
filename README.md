@@ -80,7 +80,7 @@ The stack is used to preserve return addresses during nested subroutine calls.
 
 ## Repository Structure
 
-    riscv-paint/
+    Interactive-LED-Matrix-RISC-V/
     ├── src/
     │   └── RISCV_paint.s
     └── README.md
